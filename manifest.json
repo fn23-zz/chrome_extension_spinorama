@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Spinorama Filter and Sort",
+  "version": "1.1",
+  "description": "Filter speakers on Spinorama.org by price, tone, .. ",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.spinorama.org/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.spinorama.org/scores.html*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
